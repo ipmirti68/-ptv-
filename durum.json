@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-11-29T07:46:36.760126+00:00",
+  "guncellendi_utc": "2026-11-29T20:46:02.734038+00:00",
   "aday_sayilari": {
-    "canli": 26729,
+    "canli": 26733,
     "filmler": 0,
     "diziler": 0
   },
@@ -14,7 +14,7 @@
     {
       "tur": "canli",
       "kaynak": "Rüzgar",
-      "kayit": 26729
+      "kayit": 26733
     }
   ],
   "hatalar": [
@@ -60,12 +60,12 @@
     },
     {
       "tur": "canli",
-      "kaynak": "Emek",
+      "kaynak": "falcon",
       "hata": "HTTP Error 403: Forbidden"
     },
     {
       "tur": "canli",
-      "kaynak": "falcon",
+      "kaynak": "Emek",
       "hata": "HTTP Error 403: Forbidden"
     },
     {
@@ -76,7 +76,7 @@
     {
       "tur": "canli",
       "kaynak": "Mekan",
-      "hata": "<urlopen error [Errno 113] No route to host>"
+      "hata": "<urlopen error timed out>"
     }
   ],
   "yalnizca_tr": true,
