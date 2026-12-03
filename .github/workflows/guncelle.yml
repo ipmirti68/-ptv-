@@ -50,6 +50,10 @@ jobs:
         run: |
           python -u guncelle.py
 
+      - name: Listeleri guncelle
+        run: |
+          python -u Url-Temizle.py
+
       - name: Uretilen dosyalari goster
         if: always()
         run: |
