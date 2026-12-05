@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-12-05T08:10:01.019091+00:00",
+  "guncellendi_utc": "2026-12-05T20:45:43.451888+00:00",
   "aday_sayilari": {
-    "canli": 27051,
+    "canli": 27070,
     "filmler": 0,
     "diziler": 0
   },
@@ -14,7 +14,7 @@
     {
       "tur": "canli",
       "kaynak": "Rüzgar",
-      "kayit": 27051
+      "kayit": 27070
     }
   ],
   "hatalar": [
@@ -70,12 +70,12 @@
     },
     {
       "tur": "canli",
-      "kaynak": "Tom",
-      "hata": "<urlopen error timed out>"
+      "kaynak": "Mekan",
+      "hata": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "tur": "canli",
-      "kaynak": "Mekan",
+      "kaynak": "Tom",
       "hata": "<urlopen error timed out>"
     }
   ],
