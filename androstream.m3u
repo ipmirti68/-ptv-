@@ -1,0 +1,83 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/ipmirti68/epg/main/epg.xml"
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 AZ ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebiraz1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebs1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebs2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 3 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 4 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS 5 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebs5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebsm1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ beIN SPORTS 🖥",BEIN SPORTS MAX 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivebsm2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",CBC SPORT ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivecbcs.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EUROSPORT 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivees1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EUROSPORT 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 3 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 4 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 5 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 6 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn6.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 7 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn7.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",EXXEN SPOR 8 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveexn8.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",IDMAN TV ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamliveidm.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",SMART SPOR 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivesm1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",SMART SPOR 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivesm2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",S SPORT 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivess1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",S SPORT 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivess2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",S SPORT PLUS 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivessplus1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",S SPORT PLUS 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivessplus2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 3 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 4 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb4.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 5 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb5.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 6 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb6.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 7 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb7.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR 8 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivetb8.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TRT SPOR ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivets.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TRT SPOR 1 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivets1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TRT SPOR 2 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivets2.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TRT SPOR 3 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivets3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TRT SPOR 4 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/turkiye-spor/refs/heads/main/androstream/androstreamlivets4.m3u8
