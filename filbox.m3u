@@ -1,0 +1,117 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/ipmirti68/epg/main/epg.xml"
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",24 TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/24tvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",360 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/360hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",A2 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/a2hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",A HABER HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/ahaberhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",AKIT TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/akittvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",A NEWS HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",A PARA HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/aparahd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",A SPOR HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/asporhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",ATV AVRUPA ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/atvavrupa.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",ATV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/atvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",BEIN SPORTS HABER ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/beinsportshaber.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",BENGU TURK HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/benguturkhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",BEYAZ TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/beyazhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",BRT 3 ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/brt3.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🧒◆ ÇOCUK ⭕",CARTOON NETWORK ENG ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/cartoonnetworkeng.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🧒◆ ÇOCUK ⭕",CARTOON NETWORK TR ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/cartoonnetworktr.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",CNN TURK HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/cnnturkhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📚◆ BELGESEL ⭕",DMAX HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",EKOL TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/ekoltvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",GZT HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/gzthd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",HABER GLOBAL HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/haberglobalhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",HABER TURK HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/haberturkhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",HALK TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/halktvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🕌◆ DİNİ ⭕",KABE TV ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/kabetv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",KANAL 1 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/kanal1hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",KANAL 7 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/kanal7hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",KANAL D HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/kanaldhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📺◆ GENEL ⭕",KOY TV ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/koytv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📺◆ GENEL ⭕",KOZA TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/kozatvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",KRT HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",LIDER HABER HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/liderhaberhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🧒◆ ÇOCUK ⭕",MINIKA ÇOCUK ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/minikacocuk.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",NOW HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/nowhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",NTV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/ntvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",SHOW HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/showhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",SHOW TURK HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/showturkhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📺◆ GENEL ⭕",SIFIR TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/sifirtvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🧒◆ ÇOCUK ⭕",SPACETOON HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/spacetoonhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",STAR TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/startvhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",SZC HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📺◆ GENEL ⭕",TARIM TURK ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tarimturk.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",TELE NEWS HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/telenewshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📚◆ BELGESEL ⭕",TGRT BELGESEL HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tgrtbelgeselhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",TGRT HABER HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tgrthaberhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",TGRT HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tgrthd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",THT TURK HABER HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/thturkhaberhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟩◆ SPORTS ⭕",TIVIBU SPOR HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📚◆ BELGESEL ⭕",TLC HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tlchd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",TRT 1 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/trt1hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🧒◆ ÇOCUK ⭕",TRT ÇOCUK HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/trtcocukhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",TRT HABER HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/trthaberhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",TV 100 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tv100hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",TV2 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tv2hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",TV5 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tv5hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="🟨◆ ULUSALᴴᴰ ⭕",TV8 HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tv8hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",TV NET HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tvnethd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📺◆ GENEL ⭕",TYT TURK HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tytturkhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="📰◆ HABER ⭕",ULKE TV HD ⭕▶
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/ulketvhd.m3u8
