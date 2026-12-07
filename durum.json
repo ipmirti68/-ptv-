@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-06T20:46:22.553101+00:00",
+  "guncellendi_utc": "2026-12-07T08:42:06.935255+00:00",
   "aday_sayilari": {
     "canli": 27070,
     "filmler": 0,
@@ -60,12 +60,12 @@
     },
     {
       "tur": "canli",
-      "kaynak": "Emek",
+      "kaynak": "falcon",
       "hata": "HTTP Error 403: Forbidden"
     },
     {
       "tur": "canli",
-      "kaynak": "falcon",
+      "kaynak": "Emek",
       "hata": "HTTP Error 403: Forbidden"
     },
     {
