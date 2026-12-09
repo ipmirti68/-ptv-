@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-12-08T18:53:43.904149+00:00",
+  "guncellendi_utc": "2026-12-09T11:47:21.711425+00:00",
   "aday_sayilari": {
-    "canli": 27081,
+    "canli": 27936,
     "filmler": 0,
     "diziler": 0
   },
@@ -14,7 +14,7 @@
     {
       "tur": "canli",
       "kaynak": "Rüzgar",
-      "kayit": 27081
+      "kayit": 27936
     }
   ],
   "hatalar": [
@@ -70,12 +70,12 @@
     },
     {
       "tur": "canli",
-      "kaynak": "Mekan",
+      "kaynak": "Tom",
       "hata": "<urlopen error timed out>"
     },
     {
       "tur": "canli",
-      "kaynak": "Tom",
+      "kaynak": "Mekan",
       "hata": "<urlopen error timed out>"
     }
   ],
