@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-12-10T03:25:58.045172+00:00",
+  "guncellendi_utc": "2026-12-10T23:15:43.758868+00:00",
   "aday_sayilari": {
-    "canli": 27992,
+    "canli": 27993,
     "filmler": 0,
     "diziler": 0
   },
@@ -14,7 +14,7 @@
     {
       "tur": "canli",
       "kaynak": "Rüzgar",
-      "kayit": 27992
+      "kayit": 27993
     }
   ],
   "hatalar": [
@@ -60,22 +60,22 @@
     },
     {
       "tur": "canli",
-      "kaynak": "Emek",
-      "hata": "HTTP Error 403: Forbidden"
-    },
-    {
-      "tur": "canli",
       "kaynak": "falcon",
       "hata": "HTTP Error 403: Forbidden"
     },
     {
       "tur": "canli",
-      "kaynak": "Tom",
-      "hata": "<urlopen error timed out>"
+      "kaynak": "Emek",
+      "hata": "HTTP Error 403: Forbidden"
     },
     {
       "tur": "canli",
       "kaynak": "Mekan",
+      "hata": "<urlopen error timed out>"
+    },
+    {
+      "tur": "canli",
+      "kaynak": "Tom",
       "hata": "<urlopen error timed out>"
     }
   ],
