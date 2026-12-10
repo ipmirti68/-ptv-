@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-12-09T11:47:21.711425+00:00",
+  "guncellendi_utc": "2026-12-10T03:25:58.045172+00:00",
   "aday_sayilari": {
-    "canli": 27936,
+    "canli": 27992,
     "filmler": 0,
     "diziler": 0
   },
@@ -14,7 +14,7 @@
     {
       "tur": "canli",
       "kaynak": "Rüzgar",
-      "kayit": 27936
+      "kayit": 27992
     }
   ],
   "hatalar": [
