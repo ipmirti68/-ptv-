@@ -1,22 +1,16 @@
 {
-  "guncellendi_utc": "2026-12-10T23:15:43.758868+00:00",
+  "guncellendi_utc": "2026-12-11T15:30:13.526982+00:00",
   "aday_sayilari": {
-    "canli": 27993,
+    "canli": 0,
     "filmler": 0,
     "diziler": 0
   },
   "dosya_durumlari": {
-    "canli": "güncellendi",
+    "canli": "önceki dosya korundu",
     "filmler": "önceki dosya korundu",
     "diziler": "önceki dosya korundu"
   },
-  "basarili_kaynaklar": [
-    {
-      "tur": "canli",
-      "kaynak": "Rüzgar",
-      "kayit": 27993
-    }
-  ],
+  "basarili_kaynaklar": [],
   "hatalar": [
     {
       "tur": "filmler",
@@ -67,6 +61,11 @@
       "tur": "canli",
       "kaynak": "Emek",
       "hata": "HTTP Error 403: Forbidden"
+    },
+    {
+      "tur": "canli",
+      "kaynak": "Rüzgar",
+      "hata": "[Errno 104] Connection reset by peer"
     },
     {
       "tur": "canli",
